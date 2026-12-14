@@ -54,64 +54,64 @@ export const stockholmAiEngineeringScript: MockScript = {
       output: {
         results: [
           {
-            ad_id: '31429441',
+            ad_id: '31702271',
             headline: 'AI Engineer',
-            employer_name: 'SAVR AB',
-            municipality: 'Stockholm',
-            application_deadline: '2027-03-01T23:59:59',
+            employer_name: 'Norrminds AB',
+            municipality: 'Linköping',
+            application_deadline: '2027-01-18T23:59:59',
             webpage_url:
-              'https://arbetsformedlingen.se/platsbanken/annonser/31429441',
+              'https://arbetsformedlingen.se/platsbanken/annonser/31702271',
             description_excerpt:
-              'SAVR is a fast-growing Swedish fintech company on a mission to reinvent investing. We empower investors with a platform that offers lower fees, greater transparency, and a radically improved experience. We’re not just building another investment service — we’re reimagining how financial products should work for people, not just institutions. As part of our ambitious, innovative and curious team, you’ll help shape the future of investing in Sweden and beyond. A quick note: Thi…',
-            occupation_label: 'Mjukvaruutvecklare',
+              'Vi söker en AI Engineer som vill bygga lösningar som faktiskt används i verksamheten. För dig är AI inte en demo vid sidan av, utan ett verktyg för att lösa riktiga problem, automatisera arbete och skapa bättre sätt att jobba. Du gillar att bygga, testa och få saker i produktion. Hos oss arbetar du nära både kunden och tekniken och behöver därför vara lika nyfiken på problemet som på modellen, arkitekturen eller verktyget som kan lösa det. Vad du kommer att göra Du kommer bla…',
+            occupation_label: 'Applikationsutvecklare',
           },
           {
-            ad_id: '30991050',
+            ad_id: '31798150',
             headline: 'AI Engineer',
-            employer_name: 'Umain AB',
+            employer_name: 'Sambla Group AB',
             municipality: 'Stockholm',
-            application_deadline: '2026-10-31T23:59:59',
+            application_deadline: '2026-12-15T23:59:59',
             webpage_url:
-              'https://arbetsformedlingen.se/platsbanken/annonser/30991050',
+              'https://arbetsformedlingen.se/platsbanken/annonser/31798150',
             description_excerpt:
-              "At Umain, we're not just creating software; we're crafting the future, one innovative project at a time. With our motto \"Shape, Ship, Scale,\" we empower our team to not only envision the future but also play a pivotal role in building it. We're a dynamic team where you can shape the future, ship groundbreaking solutions, and scale your abilities in many different ways. We're on the lookout for developers ready to join us in this journey, bringing passion, creativity, and dedi…",
-            occupation_label: 'Mjukvaruutvecklare',
+              'Sambla Group is a fintech company with a clear goal – to be your trusted financial partner. We’ve grown into one of the fastest-growing fintech companies, bridging the gap between borrowers and lenders, thanks to the 500+ amazing people who work here. In the summer of 2026, we were granted authorisation as a credit market company, marking an important milestone in our continued journey to expand into own lending and opening an exciting new chapter for Sambla Group. We’re hiri…',
+            occupation_label: 'Dataingenjör',
           },
           {
-            ad_id: '31420374',
-            headline: 'AI Software Engineer',
-            employer_name: 'Jobway AB',
+            ad_id: '31773257',
+            headline: 'AI Engineer',
+            employer_name: 'Voi Technology AB',
             municipality: 'Stockholm',
-            application_deadline: '2026-09-25T23:59:59',
+            application_deadline: '2027-05-23T23:59:59',
             webpage_url:
-              'https://arbetsformedlingen.se/platsbanken/annonser/31420374',
+              'https://arbetsformedlingen.se/platsbanken/annonser/31773257',
             description_excerpt:
-              'Är du en utvecklare som gärna bygger hela lösningen från idé till färdig produkt? Brinner du för AI, modern teknik och att ligga i framkant av utvecklingen? Då kan detta vara möjligheten för dig! Ansök redan idag! I rollen som AI Software Engineer hos Qrendo blir du en viktig del av ett litet, snabbfotat produktteam där du får arbeta med den senaste tekniken inom AI och mjukvaruutveckling. Du kommer att vara med och vidareutveckla ReqAI, ett AI-drivet kravhanteringssystem som…',
+              'YOUR MISSION AT VOI As an AI Engineer at Voi, you will build and own the AI platform that our business depends on. Close to 400 colleagues use Voi’s AI platform every day, and teams across the company have already built over 300 apps on our in-house app-building platform. This is a hands-on builder role in a small, senior team where your work will have company-wide impact. You will keep our existing AI platform fast, secure, and reliable, while building the next generation of…',
             occupation_label: 'Systemutvecklare/Programmerare',
           },
           {
-            ad_id: '31472123',
-            headline: 'AI Platform Engineer',
-            employer_name: 'Nordea Bank Abp, filial i Sverige',
-            municipality: 'Stockholm',
-            application_deadline: '2026-09-24T23:59:59',
+            ad_id: '31723861',
+            headline: 'AI Engineer',
+            employer_name: 'Nexer Telescope AB',
+            municipality: 'Lund',
+            application_deadline: '2027-02-10T23:59:59',
             webpage_url:
-              'https://arbetsformedlingen.se/platsbanken/annonser/31472123',
+              'https://arbetsformedlingen.se/platsbanken/annonser/31723861',
             description_excerpt:
-              'Job ID: 3525 We are looking for an AI Platform Engineer to drive the development and adoption of AI-powered solutions that strengthen our ability to detect and investigate financial crime. The role is permanent and can be based in Helsinki, Tallinn, Poland or Stockholm. About our team Meet the Data and Platform Team. Our role is to improve how we detect and investigate financial crime with the help of AI and machine learning to keep our customers, Nordea and society safe. Our…',
-            occupation_label: 'IT-arkitekt',
+              'AI Engineer with hands-on experience in LLM agents, machine learning and AI for engineering applications. Python, SQL, FastAPI and PyTorch LLM agents and Text-to-SQL Reinforcement learning, CAD and simulation Backend development and data engineering Fluent in English',
+            occupation_label: 'Systemutvecklare/Programmerare',
           },
           {
-            ad_id: '31469989',
-            headline: 'Senior AI Engineer',
-            employer_name: 'Rasulson Consulting AB',
+            ad_id: '31667316',
+            headline: 'AI Engineer',
+            employer_name: 'Redeploy AB',
             municipality: 'Stockholm',
-            application_deadline: '2026-09-16T23:59:59',
+            application_deadline: '2026-12-31T23:59:59',
             webpage_url:
-              'https://arbetsformedlingen.se/platsbanken/annonser/31469989',
+              'https://arbetsformedlingen.se/platsbanken/annonser/31667316',
             description_excerpt:
-              "Role We're looking for a senior AI Engineer for a consulting assignment focused on building AI-driven capabilities in a business-critical, quality-sensitive setting for a company within healthcare/medtech. Responsibilities Build AI functions that turn clinical content into practical, actionable suggestions for therapists in their daily work. Design end-to-end pipelines, including prompt and chain architectures, with structured outputs broken into clear, independently testable…",
-            occupation_label: 'Systemansvarig',
+              "TL;DR → You design and build production-grade RAG and agentic AI systems end-to-end. From use-case definition through to a working interface in users' hands. → Consulting across the Nordics, with clients spanning industries from financial services to manufacturing. → You work in cross-functional delivery teams alongside Data Engineers and Platform Engineers, each owning a distinct layer of the stack. → Certifications without a debate. Colleagues who are obsessed with the craf…",
+            occupation_label: 'Systemutvecklare/Programmerare',
           },
         ],
       },
@@ -121,13 +121,13 @@ export const stockholmAiEngineeringScript: MockScript = {
       toolName: 'placeAds',
       toolCallId: 'mock-sthlm-ai-call-3',
       input: {
-        ad_ids: ['31429441', '30991050', '31420374', '31472123', '31469989'],
+        ad_ids: ['31702271', '31798150', '31773257', '31723861', '31667316'],
         layout: 'grid',
         emphasis: 'none',
       },
       output: {
         accepted: true,
-        ad_ids: ['31429441', '30991050', '31420374', '31472123', '31469989'],
+        ad_ids: ['31702271', '31798150', '31773257', '31723861', '31667316'],
         layout: 'grid',
         emphasis: 'none',
       },
@@ -135,7 +135,7 @@ export const stockholmAiEngineeringScript: MockScript = {
     {
       kind: 'text',
       content:
-        ' Found 5 active roles. The strongest signal comes from AI Engineer at SAVR AB, AI Engineer at Umain AB, AI Software Engineer at Jobway AB. Cards are on the canvas to the right. Click any card to expand the description.',
+        ' Found 5 active roles. The strongest signal comes from AI Engineer at Norrminds AB, AI Engineer at Sambla Group AB, AI Engineer at Voi Technology AB. Cards are on the canvas to the right. Click any card to expand the description.',
     },
   ],
 } as const
