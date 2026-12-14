@@ -73,63 +73,65 @@ export const stockholmNursingScript: MockScript = {
       output: {
         results: [
           {
-            ad_id: '31422642',
-            headline: 'Sjuksköterska sökes till hemsjukvård Stockholm',
-            employer_name: 'Dedicare AB (publ)',
+            ad_id: '31818384',
+            headline: 'Sjuksköterska sökes till Stockholm',
+            employer_name: 'Viva Bemanning AB',
             municipality: 'Stockholm',
-            application_deadline: '2026-09-30T23:59:59',
+            application_deadline: '2026-12-18T23:59:59',
             webpage_url:
-              'https://arbetsformedlingen.se/platsbanken/annonser/31422642',
+              'https://arbetsformedlingen.se/platsbanken/annonser/31818384',
             description_excerpt:
-              'Dedicare är ett av Nordens största rekryterings- och bemanningsföretag inom vård och socialt arbete med verksamhet i Sverige, Norge, Finland och Danmark. Dedicare bemannar och rekryterar läkare, sjuksköterskor och socionomer till kunder i både privat och offentlig verksamhet. Koncernen är noterat på Nasdaq Stockholm sedan maj 2011. Dedicare är medlem i Almega Kompetensföretagen och har därmed kollektivavtal för alla anställda. Dedicare är kvalitetscertifierat enligt ISO 9001:…',
+              'Sjuksköterska sökes till Stockholm Viva Bemanning söker legitimerad sjuksköterska under perioden: v.1-14 2027 Vi söker dig som: är legitimerad sjuksköterska har relevant erfarenhet inom hälso- och sjukvård har goda kunskaper i svenska kan lämna referenser som styrker din kompetens Du är ansvarstagande, trygg i din yrkesroll och har ett professionellt bemötande. Som anställd hos Viva Bemanning erbjuds du tjänstepension, försäkringar och en personlig kontaktperson. Vi hjälper ä…',
             occupation_label: 'Sjuksköterska, grundutbildad',
           },
           {
-            ad_id: '31339409',
-            headline: 'Sjuksköterska till kranskommun till Stockholm',
-            employer_name: 'OFELIA VÅRD AB',
-            municipality: 'Södertälje',
-            application_deadline: '2026-09-14T23:59:59',
-            webpage_url:
-              'https://arbetsformedlingen.se/platsbanken/annonser/31339409',
-            description_excerpt:
-              'Ofelia Vård AB är tillsammans med Skandinavisk Hälsovård, Svensk Närsjukvård, Doc Care, HLR Landslaget och Linguacom, en del av Skandinavisk Hälsovård Group. Vi söker för kunds räkning sjuksköterska. Uppdraget gäller från omgående och under hösten. Ofelia Vård är ett auktoriserat bemanningsföretag med medlemskap i Kompetensföretagen. Med detta följer en garanti på att vi följer arbetsmarknadens lagar och regler. Vi har kollektivavtal med Vårdförbundet, Läkarförbundet och Unio…',
-            occupation_label: 'Sjuksköterska, grundutbildad',
-          },
-          {
-            ad_id: '30879803',
-            headline: 'Legitimerad Sjuksköterska Sökes till Stockholm',
-            employer_name: 'Omsorg & Behandling 1 AB',
-            municipality: 'Stockholm',
-            application_deadline: '2026-09-17T23:59:59',
-            webpage_url:
-              'https://arbetsformedlingen.se/platsbanken/annonser/30879803',
-            description_excerpt:
-              'Välkommen till Omsorg & Behandling! Just nu söker vi leg.sjuksköterskor men även ni som är specialistutbildade till vårat team. Omsorg & Behandling är ett auktoriserat bemanningsföretag för Sveriges regioner, kommuner och privata vårdgivare. Vi är ett bemanningsföretag som är aktiva i hela Sverige . Våra konsultchefer i företaget är Sjuksköterskor med lång erfarenhet från vården och arbetar aktivt ute hos våra kunder.Kollektivavtal: Vi är medlem i Tjänsteföretagens Arbetsgiva…',
-            occupation_label: 'Sjuksköterska, grundutbildad',
-          },
-          {
-            ad_id: '31441913',
-            headline: 'Vi söker sjuksköterska till HSL/LSS-teamet Stockholm',
+            ad_id: '31791798',
+            headline: 'Sjuksköterska till HSL/LSS-teamet Stockholm',
             employer_name: 'Attendo Sverige AB',
             municipality: 'Stockholm',
-            application_deadline: '2027-03-03T23:59:59',
+            application_deadline: '2026-12-31T23:59:59',
             webpage_url:
-              'https://arbetsformedlingen.se/platsbanken/annonser/31441913',
+              'https://arbetsformedlingen.se/platsbanken/annonser/31791798',
             description_excerpt:
-              'Välkommen till en värderingsstyrd organisation Vill du vara med och bygga framtidens LSS-vård? Nu har du chansen att bli en del av vårt kompetenta och engagerade team! Vi är ett arbetslag med sjuksköterskor och ett eget rehabteam – och nu söker vi en sjuksköterska till våra LSS boenden i Stockholm. Beskrivning av tjänsten: Tillsammans med kollegor inom olika professioner och externa vårdkontakter arbetar du för att skapa den bästa möjliga vården – alltid med patienten i fokus…',
+              'Sjuksköterska med kompetens inom barn- och ungdomssjukvård till vårt HSL/LSS-team i StockholmVälkommen till en värderingsstyrd organisation! Vill du vara med och utveckla framtidens hälso- och sjukvård inom LSS? Brinner du för att göra skillnad för barn och ungdomar med funktionsnedsättningar och vill använda din medicinska kompetens för att skapa trygghet, kvalitet och god vård? Då kan du vara den vi söker! Vi söker nu en engagerad sjuksköterska med erfarenhet och kompetens…',
             occupation_label: 'Sjuksköterska, grundutbildad',
           },
           {
-            ad_id: '31441198',
-            headline: 'Sjuksköterska till privat vårdcentral i Stockholm',
-            employer_name: 'Medcura AB',
+            ad_id: '31836400',
+            headline: 'Sjuksköterska inom vårdförsäkring i Stockholm',
+            employer_name: 'The Finance Family AB',
             municipality: 'Stockholm',
-            application_deadline: '2026-10-03T23:59:59',
+            application_deadline: '2027-02-28T23:59:59',
             webpage_url:
-              'https://arbetsformedlingen.se/platsbanken/annonser/31441198',
+              'https://arbetsformedlingen.se/platsbanken/annonser/31836400',
             description_excerpt:
-              'Om Jobbet Nu söker vi erfaren sjuksköterska till uppdrag på privat vårdcentral i Stockholm under vecka 37-40 på 50%. Flexibelt upplägg. Ex 4 timmar per dag eller 2-3 dagar i veckan. Du bör ha erfarenhet av Take Care journalsystem Är du intresserad eller har du frågor? Tveka inte att höra av dig! Vad erbjuder Medcura? Vi har ett brett utbud inom alla områden både hos privata aktörer och region, kommun och stat. Hos oss får du en konsultchef som vet hur du vill arbeta och som k…',
+              'The Finance Family söker nu efter en sjuksköterska för ett uppdrag i Stockholm. Tjänsten startar som ett konsultuppdrag, med möjlighet till förlängning efter uppdragets slut. Preliminär start februari/mars 2027 och t o m 31 oktober 2027 (initialt). Om rollen och arbetsuppgifter: Som sjuksköterska hos vår kund inom vårdförsäkring, blir du en del av ett större team som ansvarar för hanteringen av bolagets kunders försäkringsärenden. Du stödjer dig på gällande försäkringsvillkor…',
+            occupation_label: 'Sjuksköterska, grundutbildad',
+          },
+          {
+            ad_id: '31832931',
+            headline:
+              'Timavlönad sjuksköterska till avdelning 141, Psykosvård Stockholm',
+            employer_name: 'REGION STOCKHOLM',
+            municipality: 'Stockholm',
+            application_deadline: '2026-12-23T23:59:59',
+            webpage_url:
+              'https://arbetsformedlingen.se/platsbanken/annonser/31832931',
+            description_excerpt:
+              'Psykosvård Stockholm är en nystartad verksamhet inom Stockholms läns sjukvårdsområde. Här samlar vi vården för patienter över 18 år med psykossjukdom i en organisatorisk enhet. Vi erbjuder bedömning, utredning och behandling enligt nationella riktlinjer och regionala vårdprogram. Inom Psykosvård Stockholm bedriver vi utvecklingsarbete, utbildning och forskning kring psykossjukdom. Vi arbetar i multiprofessionella team för att göra vården och behandlingen runt patienten så god…',
+            occupation_label: 'Sjuksköterska, grundutbildad',
+          },
+          {
+            ad_id: '31820536',
+            headline:
+              'Sjuksköterska för bemanningsuppdrag till palliativ avdelning Stockholm',
+            employer_name: 'Capio Sverige AB',
+            municipality: 'Stockholm',
+            application_deadline: '2026-12-31T23:59:59',
+            webpage_url:
+              'https://arbetsformedlingen.se/platsbanken/annonser/31820536',
+            description_excerpt:
+              'Om oss Capio Bemanning & Rekrytering (CBR) erbjuder bemanningsuppdrag och rekryteringsuppdrag över hela Sverige. Bemanning av specialistläkare, legitimerade läkare, sjuksköterskor, arbetsterapeuter, fysioterapeuter och dietister inom bl.a Geriatrik, Rehab, ASiH, Palliativ slutenvård, läkarinsatser i särskilt boende (SÄBO). Vi erbjuder flexibla och varierande uppdrag med konkurrenskraftiga villkor. Bemanningsuppdragen varierar från enstaka pass till uppdrag över längre tidsper…',
             occupation_label: 'Sjuksköterska, grundutbildad',
           },
         ],
@@ -143,15 +145,15 @@ export const stockholmNursingScript: MockScript = {
         groups: [
           {
             label: 'Strong fit',
-            ad_ids: ['31422642', '31339409'],
+            ad_ids: ['31818384', '31791798'],
           },
           {
             label: 'Consider',
-            ad_ids: ['30879803', '31441913'],
+            ad_ids: ['31836400', '31832931'],
           },
           {
             label: 'Worth a look',
-            ad_ids: ['31441198'],
+            ad_ids: ['31820536'],
           },
         ],
       },
@@ -160,15 +162,15 @@ export const stockholmNursingScript: MockScript = {
         groups: [
           {
             label: 'Strong fit',
-            ad_ids: ['31422642', '31339409'],
+            ad_ids: ['31818384', '31791798'],
           },
           {
             label: 'Consider',
-            ad_ids: ['30879803', '31441913'],
+            ad_ids: ['31836400', '31832931'],
           },
           {
             label: 'Worth a look',
-            ad_ids: ['31441198'],
+            ad_ids: ['31820536'],
           },
         ],
       },
@@ -180,25 +182,25 @@ export const stockholmNursingScript: MockScript = {
       input: {
         links: [
           {
-            ad_id: '31422642',
+            ad_id: '31818384',
             score: 0.92,
             rationale:
               'Cardiology specialist scope aligns with the profile training.',
           },
           {
-            ad_id: '31339409',
+            ad_id: '31791798',
             score: 0.8,
             rationale:
               'Acute-ward responsibility matches the experience in the profile.',
           },
           {
-            ad_id: '30879803',
+            ad_id: '31836400',
             score: 0.68,
             rationale:
               'Generalist nursing role that the profile experience covers.',
           },
           {
-            ad_id: '31441913',
+            ad_id: '31832931',
             score: 0.56,
             rationale:
               'Generalist nursing role that the profile experience covers.',
@@ -209,25 +211,25 @@ export const stockholmNursingScript: MockScript = {
         accepted: true,
         links: [
           {
-            ad_id: '31422642',
+            ad_id: '31818384',
             score: 0.92,
             rationale:
               'Cardiology specialist scope aligns with the profile training.',
           },
           {
-            ad_id: '31339409',
+            ad_id: '31791798',
             score: 0.8,
             rationale:
               'Acute-ward responsibility matches the experience in the profile.',
           },
           {
-            ad_id: '30879803',
+            ad_id: '31836400',
             score: 0.68,
             rationale:
               'Generalist nursing role that the profile experience covers.',
           },
           {
-            ad_id: '31441913',
+            ad_id: '31832931',
             score: 0.56,
             rationale:
               'Generalist nursing role that the profile experience covers.',
